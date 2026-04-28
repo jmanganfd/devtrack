@@ -1,4 +1,4 @@
-# DevTrack — Pre-Development Entitlement Management Platform
+# DevTrack Pre-Development Entitlement Management Platform
 
 > **Replacing spreadsheets and email chains with a purpose-built 
 > platform for managing municipal development approvals in Canada.**
